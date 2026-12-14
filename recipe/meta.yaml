@@ -1,5 +1,5 @@
 {% set name = "wemake-python-styleguide" %}
-{% set version = "1.9.0" %}
+{% set version = "1.9.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/wemake_python_styleguide-{{ version }}.tar.gz
-  sha256: 42d474e9d248f12f28f39b64ec37173e98010626ef2a13ef7f66236550c2f82e
+  sha256: 570cc75d235aef7380a0bc3c7dc9e91204626e8a6fba4f3258e839fe55c5b294
 
 build:
   noarch: python
